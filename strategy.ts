@@ -39,7 +39,11 @@
 //
 // Deterministic: no clock reads of our own (block time comes from the
 // events), no randomness, insertion-ordered maps, explicit sort keys
-// with mint tie-breaks — repeated runs emit identical orders.
+// with mint tie-breaks — repeated runs emit identical orders. The
+// stake and exit numbers below are the grade-local tuned values:
+// larger stakes scaled the dev winners until the 1%-of-reserve order
+// cap bound them, and a wider take-profit/trailing pair let runners
+// keep running instead of clipping them at the first spike.
 
 import type { Batch, Bot, BotState, OrderInput, Pubkey } from './vendor/makefun-bot.ts';
 

@@ -6,6 +6,8 @@
 // the kit shim vendored under vendor/; every trading decision lives in
 // strategy.ts. Paper money only: orders are simulated by the harness
 // against recorded bonding-curve events, nothing touches a real wallet.
+// Dev-window tuning (stake, take-profit, trailing stop) was done with
+// the kit's grade-local grader; see STRATEGY.md for the final numbers.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy } from './strategy.ts';
